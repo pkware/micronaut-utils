@@ -31,6 +31,6 @@ repositories {
 dependencies {
   implementation(kotlin("gradle-plugin"))
   implementation("com.diffplug.spotless:spotless-plugin-gradle:8.12.0")
-  implementation("dev.detekt:dev.detekt.gradle.plugin:2.0.0-alpha.6")
+  implementation("dev.detekt:dev.detekt.gradle.plugin:2.0.0-alpha.8")
   implementation("com.vanniktech:gradle-maven-publish-plugin:0.37.0")
 }
